@@ -3,6 +3,7 @@
 **Kaggle username:** `eshaanagarwal06`  
 **Final public leaderboard macro-F1:** **0.56589**
 **Final private leaderboard macro-F1:** **0.57268**
+**Final grade: 100%**
 **Final model:** Ordinal Logistic Regression + ExtraTrees residual correction
 
 The goal of this project was to predict **1–5 music review ratings** from review text and metadata. The dataset contains **447,583 reviews**: **367,583 labeled reviews** and **80,000 unlabeled reviews** whose ratings had to be predicted for Kaggle submission. Because the competition was scored using **macro-averaged F1**, performance on less frequent ratings mattered just as much as performance on the dominant five-star class. My final submission used a hybrid pipeline combining **TF-IDF text features**, **41 engineered metadata features**, **ordinal Logistic Regression**, and a second-stage **ExtraTrees residual correction**.
